@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(mvn compile:*)",
+      "Bash(mvn dependency:resolve -q)",
+      "Bash(mvn dependency:resolve -U)",
+      "Bash(mvn dependency:tree -Dincludes=dev.langchain4j)",
+      "Bash(mvn help:effective-pom -Dartifact=dev.langchain4j:langchain4j-spring-boot-starter:1.0.1-beta6)",
+      "Bash(jar tf:*)",
+      "Bash(while read:*)",
+      "Bash(do if:*)",
+      "Bash(then echo:*)",
+      "Bash(unzip -l langchain4j-spring-boot-starter-1.0.1-beta6.jar)",
+      "Bash(unzip -l langchain4j-core-1.0.0-beta3.jar)",
+      "Bash(mvn spring-boot:run)",
+      "Bash(mvn clean:*)",
+      "Bash(curl -X POST http://localhost:8080/api/chat/simple -H 'Content-Type: application/json' -d {message:你好})",
+      "Bash(curl -X GET http://localhost:8080/api/rag/status)",
+      "Bash(netstat -ano)",
+      "Bash(curl:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run *)",
+      "Bash(npx vue-tsc *)",
+      "Bash(pkill -f \"vite\")"
+    ]
+  }
+}

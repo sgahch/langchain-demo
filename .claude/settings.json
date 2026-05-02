@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tasklist /fi \"PID eq 20992\")",
+      "Bash(tasklist)",
+      "Bash(taskkill //F //PID 20992)",
+      "Bash(taskkill //F //PID 43184)",
+      "Bash(awk '{print $5}')",
+      "Bash(ollama list *)",
+      "Bash(/c/Users/Ynchen/AppData/Local/Programs/Ollama/ollama.exe list *)"
+    ]
+  }
+}
